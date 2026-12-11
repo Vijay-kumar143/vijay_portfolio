@@ -1642,6 +1642,13 @@
   margin-top: 2px;
 }
 
+.project-actions {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 /* 7. CERTIFICATIONS */
 .certs-grid {
   display: grid;
