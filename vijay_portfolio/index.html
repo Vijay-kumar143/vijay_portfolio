@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050814" />
+  <title>Gaddam Vijay Kumar | Software Developer &amp; AI/Data Science Portfolio</title>
+  <meta name="description" content="Official developer portfolio of Gaddam Vijay Kumar — Computer Science &amp; Engineering student (8.0 CGPA) passionate about Software Development, Artificial Intelligence, Data Science, Analytics, and Problem Solving." />
+  <meta name="keywords" content="Gaddam Vijay Kumar, Software Developer, AI, Data Science, Python Programmer, CR Reddy Engineering College, Smart Community Solver, Portfolio" />
+  <meta name="author" content="Gaddam Vijay Kumar" />
+  <meta property="og:title" content="Gaddam Vijay Kumar | Developer &amp; AI Portfolio" />
+  <meta property="og:description" content="Computer Science &amp; Engineering student with an 8.0 CGPA specializing in Python, Java, AI, Data Science, and full-stack problem solving." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Cinematic VK Logo Intro Screen -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-curtain curtain-top"></div>
+    <div class="preloader-curtain curtain-bottom"></div>
+    <div class="preloader-inner">
+      <div class="vk-loader-ring">
+        <div class="vk-halo"></div>
+        <svg class="vk-svg-logo" viewBox="0 0 140 140" width="124" height="124" aria-hidden="true">
+          <defs>
+            <linearGradient id="loaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff7a2f" />
+              <stop offset="50%" stop-color="#f5f5f7" />
+              <stop offset="100%" stop-color="#22d3ee" />
+            </linearGradient>
+          </defs>
+          <circle class="vk-orbit-ring" cx="70" cy="70" r="62" fill="none" stroke="rgba(255, 122, 47, 0.28)" stroke-width="1.2" stroke-dasharray="6 8" />
+          <polygon class="vk-hex" points="70,12 120,41 120,99 70,128 20,99 20,41" fill="rgba(12, 13, 18, 0.85)" stroke="url(#loaderGrad)" stroke-width="2.4" />
+          <path class="vk-letter-v" d="M40 48 L57 92 L74 48" fill="none" stroke="#ff7a2f" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path class="vk-letter-k" d="M80 48 L80 92 M80 70 L102 48 M87 63 L104 92" fill="none" stroke="#22d3ee" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <div class="preloader-status">
+        <span class="preloader-name">GADDAM VIJAY KUMAR</span>
+        <span class="mono-tag">LOADING EXPERIENCE</span>
+        <div class="preloader-bar"><span class="preloader-bar-fill"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Smooth Glowing Liquid Cursor Trail & Core Dot -->
+  <canvas id="cursorTrailCanvas" class="cursor-trail-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Interactive Animated Gradient Mesh, Grain & Ambient Backgrounds -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora-mesh"></div>
+    <div class="film-grain"></div>
+    <div class="gradient-orb orb-1" data-parallax="0.04"></div>
+    <div class="gradient-orb orb-2" data-parallax="-0.05"></div>
+    <div class="gradient-orb orb-3" data-parallax="0.03"></div>
+    <div class="grid-overlay"></div>
+    <div class="mouse-spotlight" id="mouseSpotlight"></div>
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo magnetic" aria-label="Gaddam Vijay Kumar Home">
+        <span class="brand-badge">VK</span>
+        <span class="brand-text">Vijay Kumar</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#internship" class="nav-link">Internship</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Project</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Gaddam_Vijay_Kumar_Resume.pdf" download="Gaddam_Vijay_Kumar_Resume.pdf" class="btn btn-sm btn-outline magnetic js-resume-link" aria-label="Download Resume PDF">
+          <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open mobile navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Responsive Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-badge">VK</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close mobile navigation menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About Me</a>
+        <a href="#education" class="mobile-nav-link">Education</a>
+        <a href="#internship" class="mobile-nav-link">Internship</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#certifications" class="mobile-nav-link">Certifications</a>
+        <a href="#achievements" class="mobile-nav-link">Achievements</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="assets/Gaddam_Vijay_Kumar_Resume.pdf" download="Gaddam_Vijay_Kumar_Resume.pdf" class="btn btn-primary w-full js-resume-link">Download Resume</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <canvas id="hero3dCanvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+
+      <!-- Floating Technology Symbols Around Hero -->
+      <div class="hero-tech-orbit" aria-hidden="true">
+        <div class="tech-symbol-node sym-python" data-parallax="0.05">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2c-3 0-4 1.4-4 3.2V8h4v1H6.5C4.6 9 3 10.6 3 13s1.6 4 3.5 4H8v-2.2C8 13 9.4 11.5 11.5 11.5h5c1.5 0 2.5-1 2.5-2.5V5.2C19 3.4 17.5 2 12 2z" />
+            <circle cx="9.8" cy="5.2" r="0.8" fill="currentColor" />
+            <path d="M12 22c3 0 4-1.4 4-3.2V16h-4v-1h5.5c1.9 0 3.5-1.6 3.5-4s-1.6-4-3.5-4H16v2.2c0 1.8-1.4 3.3-3.5 3.3h-5c-1.5 0-2.5 1-2.5 2.5v3.8C5 20.6 6.5 22 12 22z" />
+          </svg>
+          <span>Python</span>
+        </div>
+        <div class="tech-symbol-node sym-ai" data-parallax="-0.06">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12" />
+          </svg>
+          <span>AI / ML</span>
+        </div>
+        <div class="tech-symbol-node sym-sql" data-parallax="0.04">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+            <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" />
+          </svg>
+          <span>SQL</span>
+        </div>
+        <div class="tech-symbol-node sym-aws" data-parallax="-0.04">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6.5 19h11a4.5 4.5 0 0 0 .9-8.9A5.5 5.5 0 0 0 7.7 8.4 4 4 0 0 0 6.5 19z" />
+          </svg>
+          <span>AWS</span>
+        </div>
+        <div class="tech-symbol-node sym-git" data-parallax="0.06">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="6" cy="6" r="2.5" />
+            <circle cx="18" cy="6" r="2.5" />
+            <circle cx="6" cy="18" r="2.5" />
+            <path d="M6 8.5v7M18 8.5c0 4-3 5.5-9.5 6.5" />
+          </svg>
+          <span>Git</span>
+        </div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge reveal-up">
+            <span class="pulse-dot"></span>
+            <span>B.Tech CSE &bull; Class of 2027 &bull; 8.0 CGPA</span>
+          </div>
+
+          <!-- Floating 3D Elements Around Name -->
+          <div class="hero-name-stage">
+            <div class="floating-3d-chip chip-ai" data-parallax="0.06" aria-hidden="true">
+              <span class="chip-glow"></span>
+              <code>AI / ML</code>
+            </div>
+            <div class="floating-3d-chip chip-py" data-parallax="-0.07" aria-hidden="true">
+              <span class="chip-glow"></span>
+              <code>Python &amp; Java</code>
+            </div>
+            <div class="floating-3d-chip chip-data" data-parallax="0.05" aria-hidden="true">
+              <span class="chip-glow"></span>
+              <code>Data Science</code>
+            </div>
+
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-title letter-reveal" data-text="GADDAM VIJAY KUMAR">
+              GADDAM VIJAY KUMAR
+            </h1>
+          </div>
+
+          <div class="hero-typing-wrap">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typingText" class="typing-text">Software Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description reveal-up">
+            Computer Science &amp; Engineering student crafting intelligent, data-driven software solutions across AI, Data Science, Analytics, and full-stack web engineering.
+          </p>
+
+          <div class="hero-cta-group reveal-up">
+            <a href="#projects" class="btn btn-primary magnetic">
+              <span>Explore Featured Project</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="assets/Gaddam_Vijay_Kumar_Resume.pdf" download="Gaddam_Vijay_Kumar_Resume.pdf" class="btn btn-glass magnetic js-resume-link">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-outline magnetic">Get In Touch</a>
+          </div>
+
+          <!-- Official Social Media Icons in Hero -->
+          <div class="hero-social-row reveal-up">
+            <span class="social-label">Connect with me</span>
+            <div class="social-icons floating-socials">
+              <a href="https://www.linkedin.com/in/gaddam-vijay-kumar-reddy-b51a522a6/" target="_blank" rel="noopener noreferrer" class="social-icon-link social-linkedin magnetic" aria-label="Gaddam Vijay Kumar LinkedIn Profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </a>
+              <a href="https://github.com/Vijay-Kumar143" target="_blank" rel="noopener noreferrer" class="social-icon-link social-github magnetic" aria-label="Gaddam Vijay Kumar GitHub Profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/vijay__reddy____/" target="_blank" rel="noopener noreferrer" class="social-icon-link social-instagram magnetic" aria-label="Gaddam Vijay Kumar Instagram Profile (opens in new tab)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                  <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prominent 3D Glassmorphism Profile Photo Showcase on Right -->
+        <div class="hero-visual reveal-up">
+          <div class="photo-showcase-wrap">
+            <!-- Subtle Floating Particles Around the Frame -->
+            <div class="photo-orbit-particles" aria-hidden="true">
+              <span class="orbit-p p1"></span>
+              <span class="orbit-p p2"></span>
+              <span class="orbit-p p3"></span>
+              <span class="orbit-p p4"></span>
+              <span class="orbit-p p5"></span>
+              <span class="orbit-p p6"></span>
+              <span class="orbit-p p7"></span>
+              <span class="orbit-p p8"></span>
+            </div>
+
+            <div class="photo-float-shell">
+              <div class="photo-glass-frame glass-card glow-card tilt-card" id="heroPhotoCard" data-tilt-max="9">
+                <div class="glow-border"></div>
+                <div class="photo-glass-reflection" aria-hidden="true"></div>
+                <div class="photo-frame-inner">
+                  <div class="hero-photo-viewport" id="heroPhotoViewport">
+                    <img
+                      src="assets/profile-photo.jpg"
+                      alt="Gaddam Vijay Kumar — Software Developer and AI &amp; Data Science Student"
+                      class="hero-profile-img"
+                      id="heroProfileImg"
+                      width="768"
+                      height="1024"
+                      decoding="async"
+                      fetchpriority="high"
+                    />
+                  </div>
+
+                  <div class="photo-card-footer">
+                    <div class="photo-identity">
+                      <strong>Gaddam Vijay Kumar</strong>
+                      <span>B.Tech CSE &bull; 2027</span>
+                    </div>
+                    <div class="holo-metrics compact-metrics">
+                      <div class="holo-metric">
+                        <span class="metric-val">8.0</span>
+                        <span class="metric-lbl">CGPA</span>
+                      </div>
+                      <div class="holo-metric">
+                        <span class="metric-val">SIH</span>
+                        <span class="metric-lbl">Hackathon</span>
+                      </div>
+                      <div class="holo-metric">
+                        <span class="metric-val">6+</span>
+                        <span class="metric-lbl">Certs</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me section">
+        <span class="scroll-mouse"></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Horizontal Kinetic Typography Marquee -->
+    <div class="kinetic-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>SOFTWARE DEVELOPER</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">ARTIFICIAL INTELLIGENCE</span>
+        <span class="marquee-sep">&bull;</span>
+        <span>DATA SCIENCE &amp; ANALYTICS</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">PYTHON &amp; JAVA</span>
+        <span class="marquee-sep">&bull;</span>
+        <span>SMART COMMUNITY SOLVER</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">PROBLEM SOLVING</span>
+        <span class="marquee-sep">&bull;</span>
+        <span>SOFTWARE DEVELOPER</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">ARTIFICIAL INTELLIGENCE</span>
+        <span class="marquee-sep">&bull;</span>
+        <span>DATA SCIENCE &amp; ANALYTICS</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">PYTHON &amp; JAVA</span>
+        <span class="marquee-sep">&bull;</span>
+        <span>SMART COMMUNITY SOLVER</span>
+        <span class="marquee-sep">&bull;</span>
+        <span class="marquee-outline">PROBLEM SOLVING</span>
+        <span class="marquee-sep">&bull;</span>
+      </div>
+    </div>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">01 / PROFILE</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">Driven by curiosity, clean architecture, and analytical problem solving.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card glow-card about-main-card reveal-up">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="about-lead">
+                <div class="avatar-emblem" aria-hidden="true">
+                  <span>VK</span>
+                </div>
+                <div>
+                  <h3>Gaddam Vijay Kumar</h3>
+                  <p class="about-role">Computer Science &amp; Engineering Student</p>
+                  <p class="about-location">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    Udayagiri, Andhra Pradesh, India
+                  </p>
+                </div>
+              </div>
+
+              <p class="about-intro-text">
+                I am a Computer Science and Engineering student with an 8.0 CGPA, interested in software development, artificial intelligence, data science, analytics and problem solving.
+              </p>
+
+              <div class="about-highlights">
+                <div class="highlight-pill">
+                  <span class="pill-dot cyan"></span>
+                  <span>Full-Stack Civic AI Builder</span>
+                </div>
+                <div class="highlight-pill">
+                  <span class="pill-dot purple"></span>
+                  <span>Data Science Intern (Slash Mark IT)</span>
+                </div>
+                <div class="highlight-pill">
+                  <span class="pill-dot blue"></span>
+                  <span>Smart India Hackathon Participant</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats-grid">
+            <div class="glass-card stat-card reveal-up" style="--delay: 0.05s">
+              <span class="stat-number">8.0</span>
+              <span class="stat-title">B.Tech CGPA</span>
+              <span class="stat-desc">CR Reddy Engineering College</span>
+            </div>
+            <div class="glass-card stat-card reveal-up" style="--delay: 0.1s">
+              <span class="stat-number">2027</span>
+              <span class="stat-title">Graduation</span>
+              <span class="stat-desc">Computer Science &amp; Engg.</span>
+            </div>
+            <div class="glass-card stat-card reveal-up" style="--delay: 0.15s">
+              <span class="stat-number">92.7%</span>
+              <span class="stat-title">Intermediate</span>
+              <span class="stat-desc">927/1000 &bull; A Grade (MPC)</span>
+            </div>
+            <div class="glass-card stat-card reveal-up" style="--delay: 0.2s">
+              <span class="stat-number">600/600</span>
+              <span class="stat-title">SSC Score</span>
+              <span class="stat-desc">First Division &bull; 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Interactive Developer Workspace Visual -->
+        <div class="workspace-3d-shell reveal-up">
+          <div class="workspace-3d-header">
+            <div>
+              <span class="section-eyebrow">INTERACTIVE 3D WORKSPACE</span>
+              <h3 class="workspace-heading">Engineering Environment</h3>
+            </div>
+            <div class="workspace-file-tabs" role="tablist" aria-label="Workspace code views">
+              <button type="button" class="ws-tab active" data-ws="classifier" role="tab" aria-selected="true">classifier.py</button>
+              <button type="button" class="ws-tab" data-ws="queries" role="tab" aria-selected="false">schema.sql</button>
+              <button type="button" class="ws-tab" data-ws="linux" role="tab" aria-selected="false">system.sh</button>
+            </div>
+          </div>
+
+          <div class="workspace-3d-stage" id="workspace3dStage">
+            <div class="workspace-ambient-glow" aria-hidden="true"></div>
+
+            <!-- Video 2-Inspired Studio Desk Lamp & Warm Amber Cone -->
+            <div class="desk-lamp-rig" aria-hidden="true">
+              <svg class="desk-lamp-svg" viewBox="0 0 120 140" width="96" height="112" fill="none">
+                <path d="M24 132 H76" stroke="rgba(255,255,255,0.28)" stroke-width="4" stroke-linecap="round" />
+                <path d="M44 132 L32 82 L64 38" stroke="rgba(255,255,255,0.36)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M56 26 L94 42 L76 60 L48 44 Z" fill="#181920" stroke="#ff7a2f" stroke-width="1.8" />
+                <ellipse cx="83" cy="51" rx="9" ry="4" transform="rotate(-42 83 51)" fill="#ffae78" />
+              </svg>
+              <div class="desk-light-cone"></div>
+            </div>
+
+            <!-- Floating Code Editor Window -->
+            <div class="ws-editor-window glass-card">
+              <div class="ws-titlebar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="ws-filepath" id="wsFilePath">ai/classifier.py</span>
+                <span class="ws-lang-badge" id="wsLangBadge">Python</span>
+              </div>
+
+              <div class="ws-code-body">
+                <pre class="ws-code-panel active" data-ws-panel="classifier"><code><span class="c-kw">from</span> sklearn.feature_extraction.text <span class="c-kw">import</span> TfidfVectorizer
+<span class="c-kw">from</span> sklearn.linear_model <span class="c-kw">import</span> LogisticRegression
+
+<span class="c-kw">def</span> <span class="c-fn">predict_civic_issue</span>(complaint_text: <span class="c-ty">str</span>) -> <span class="c-ty">dict</span>:
+    category = classifier.predict([complaint_text])[<span class="c-num">0</span>]
+    priority = priority_model.assess(complaint_text, category)
+    <span class="c-kw">return</span> {<span class="c-str">"category"</span>: category, <span class="c-str">"priority"</span>: priority}</code></pre>
+
+                <pre class="ws-code-panel" data-ws-panel="queries"><code><span class="c-kw">SELECT</span> c.complaint_id, c.category, c.priority, c.status
+<span class="c-kw">FROM</span> complaints c
+<span class="c-kw">WHERE</span> c.status <span class="c-kw">IN</span> (<span class="c-str">'Pending'</span>, <span class="c-str">'In Progress'</span>)
+<span class="c-kw">ORDER BY</span> c.created_at <span class="c-kw">DESC</span>;</code></pre>
+
+                <pre class="ws-code-panel" data-ws-panel="linux"><code><span class="c-cm"># Cloud &amp; Linux workflow check</span>
+<span class="c-fn">git</span> status --short
+<span class="c-fn">python</span> -m pytest tests -v
+<span class="c-cm"># AWS Fundamentals &bull; Linux &bull; Computer Networks</span></code></pre>
+              </div>
+            </div>
+
+            <!-- Floating Terminal Panel -->
+            <div class="ws-terminal-panel glass-card">
+              <div class="ws-terminal-bar">
+                <span class="mono-tag">TERMINAL</span>
+                <span class="ws-status-dot"></span>
+              </div>
+              <div class="ws-terminal-lines">
+                <p><span class="t-prompt">$</span> python train_model.py</p>
+                <p class="t-ok">&gt; TF-IDF + LogisticRegression ready</p>
+                <p><span class="t-prompt">$</span> flask run --port 5000</p>
+                <p class="t-cyan">&gt; Leaflet GeoMap &amp; Admin Dashboard active</p>
+              </div>
+            </div>
+
+            <!-- Floating Stack Telemetry Chip & Tactile Sticky Note -->
+            <div class="ws-bottom-row">
+              <div class="ws-telemetry-chip glass-card">
+                <span class="mono-tag">STACK</span>
+                <strong>Python &bull; Java &bull; SQL &bull; AWS &bull; Linux &bull; Git</strong>
+              </div>
+              <div class="ws-sticky-note" aria-hidden="true">
+                <span class="sticky-pin"></span>
+                <small>NOTE // 2026</small>
+                <p>Ship clean AI + Full-Stack civic systems.</p>
+              </div>
+            </div>
+            <div class="desk-surface-edge" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION (Animated Timeline) -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">02 / ACADEMIC JOURNEY</span>
+          <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+          <p class="section-subtitle">Strong academic foundation built with consistency and discipline.</p>
+        </div>
+
+        <div class="timeline" id="educationTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true"><span></span></div>
+            <div class="glass-card glow-card timeline-card">
+              <div class="glow-border"></div>
+              <div class="card-body">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Expected Graduation: 2027</span>
+                  <span class="timeline-badge badge-cyan">CGPA: 8.0</span>
+                </div>
+                <h3>CR Reddy Engineering College</h3>
+                <p class="timeline-degree">B.Tech &ndash; Computer Science &amp; Engineering</p>
+                <p class="timeline-detail">Focused on core CS fundamentals, Python &amp; Java development, databases, operating systems, computer networks, and applied AI/Data Science.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true"><span></span></div>
+            <div class="glass-card glow-card timeline-card">
+              <div class="glow-border"></div>
+              <div class="card-body">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2023</span>
+                  <span class="timeline-badge badge-purple">927/1000 | A Grade</span>
+                </div>
+                <h3>Narayana Junior College</h3>
+                <p class="timeline-degree">Intermediate &ndash; MPC</p>
+                <p class="timeline-detail">Completed Mathematics, Physics, and Chemistry specialization with 927/1000 marks and A Grade distinction.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true"><span></span></div>
+            <div class="glass-card glow-card timeline-card">
+              <div class="glow-border"></div>
+              <div class="card-body">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2021</span>
+                  <span class="timeline-badge badge-blue">600/600 | First Division</span>
+                </div>
+                <h3>Netaji Brilliant School, Vijayawada</h3>
+                <p class="timeline-degree">SSC &ndash; 2021</p>
+                <p class="timeline-detail">Achieved a perfect 600/600 score with First Division honors.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERNSHIP SECTION -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">03 / EXPERIENCE</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">Applying data science and structured problem-solving in industry workflows.</p>
+        </div>
+
+        <article class="glass-card glow-card internship-card reveal-up">
+          <div class="glow-border"></div>
+          <div class="card-body">
+            <div class="internship-header">
+              <div>
+                <span class="internship-tag">INTERNSHIP</span>
+                <h3>Data Science Intern</h3>
+                <p class="internship-company">Slash Mark IT Solutions</p>
+              </div>
+              <div class="internship-duration">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <span>June 2026 &ndash; August 2026</span>
+              </div>
+            </div>
+
+            <ul class="internship-list">
+              <li>Learned Data Science concepts and practical applications.</li>
+              <li>Worked with data handling and analysis.</li>
+              <li>Gained exposure to basic machine-learning methodologies.</li>
+              <li>Practiced structured problem solving and project-based technical work.</li>
+            </ul>
+
+            <div class="internship-tags">
+              <span>Data Science</span>
+              <span>Data Analysis</span>
+              <span>Machine Learning</span>
+              <span>Problem Solving</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">04 / CAPABILITIES</span>
+          <h2 class="section-title">Technical &amp; Core <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Interactive overview of programming languages, systems knowledge, tools, and professional strengths.</p>
+        </div>
+
+        <div class="skills-filter reveal-up" role="tablist" aria-label="Skill category filter">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-filter="dev" role="tab" aria-selected="false">Programming &amp; Web</button>
+          <button type="button" class="filter-btn" data-filter="infra" role="tab" aria-selected="false">Cloud, Systems &amp; Tools</button>
+          <button type="button" class="filter-btn" data-filter="core" role="tab" aria-selected="false">Core Skills</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Programming -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="dev">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Programming</span>
+                <span class="skill-icon-box" aria-hidden="true">{ }</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="90">
+                  <div class="skill-meter-top"><span>Python</span><span class="mono-val">90%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+                <div class="skill-meter" data-level="82">
+                  <div class="skill-meter-top"><span>Java</span><span class="mono-val">82%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="dev">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Database</span>
+                <span class="skill-icon-box" aria-hidden="true">DB</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="85">
+                  <div class="skill-meter-top"><span>SQL</span><span class="mono-val">85%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+              <p class="skill-note">Relational schema design, querying, and data integrity management.</p>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="dev">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Web Development</span>
+                <span class="skill-icon-box" aria-hidden="true">&lt;/&gt;</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="88">
+                  <div class="skill-meter-top"><span>HTML</span><span class="mono-val">88%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+                <div class="skill-meter" data-level="84">
+                  <div class="skill-meter-top"><span>CSS</span><span class="mono-val">84%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cloud -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="infra">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Cloud</span>
+                <span class="skill-icon-box" aria-hidden="true">AWS</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="78">
+                  <div class="skill-meter-top"><span>AWS Fundamentals</span><span class="mono-val">78%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+              <p class="skill-note">Cloud architecture basics, core AWS services, and deployment readiness.</p>
+            </div>
+          </div>
+
+          <!-- Systems -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="infra">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Systems</span>
+                <span class="skill-icon-box" aria-hidden="true">OS</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="80">
+                  <div class="skill-meter-top"><span>Linux</span><span class="mono-val">80%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+                <div class="skill-meter" data-level="82">
+                  <div class="skill-meter-top"><span>Operating Systems</span><span class="mono-val">82%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+                <div class="skill-meter" data-level="80">
+                  <div class="skill-meter-top"><span>Computer Networks</span><span class="mono-val">80%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="glass-card glow-card skill-card reveal-up" data-category="infra">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Tools</span>
+                <span class="skill-icon-box" aria-hidden="true">GIT</span>
+              </div>
+              <div class="skill-bars">
+                <div class="skill-meter" data-level="86">
+                  <div class="skill-meter-top"><span>Git</span><span class="mono-val">86%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+                <div class="skill-meter" data-level="85">
+                  <div class="skill-meter-top"><span>GitHub</span><span class="mono-val">85%</span></div>
+                  <div class="skill-track"><div class="skill-fill"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Skills -->
+          <div class="glass-card glow-card skill-card skill-card-wide reveal-up" data-category="core">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="skill-card-head">
+                <span class="skill-cat-tag">Core Skills</span>
+                <span class="skill-icon-box" aria-hidden="true">PRO</span>
+              </div>
+              <div class="core-skills-cloud">
+                <span class="core-pill">Communication</span>
+                <span class="core-pill">Analytical Thinking</span>
+                <span class="core-pill">Problem Solving</span>
+                <span class="core-pill">Process Handling</span>
+                <span class="core-pill">Data Accuracy</span>
+                <span class="core-pill">Team Collaboration</span>
+                <span class="core-pill">Documentation</span>
+                <span class="core-pill">Time Management</span>
+                <span class="core-pill">Adaptability</span>
+                <span class="core-pill">Fast Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION (ONLY Smart Community Solver) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">05 / FEATURED WORK</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Project</span></h2>
+          <p class="section-subtitle">AI-powered civic technology engineered for real-world community issue resolution.</p>
+        </div>
+
+        <article class="featured-project-card glass-card glow-card showcase-3d-card reveal-up" id="featuredProjectCard">
+          <div class="glow-border"></div>
+          <div class="project-layout">
+            <!-- Left Side: 3D Rotating Interactive Visual Preview -->
+            <div class="project-visual-pane">
+              <div class="project-badge-row">
+                <span class="featured-pill">FEATURED PROJECT</span>
+                <span class="stack-pill">AI + Full Stack</span>
+                <button type="button" class="rotate-toggle-btn" id="projectRotateToggle" aria-pressed="true" title="Toggle 3D Showcase Orbit">
+                  <span class="orbit-dot"></span>
+                  <span>3D Orbit: ON</span>
+                </button>
+              </div>
+
+              <div class="showcase-3d-perspective">
+                <div class="civic-preview-stage showcase-3d-stage" id="project3dStage" aria-label="Interactive 3D module preview for Smart Community Solver">
+                  <div class="stage-depth-grid" aria-hidden="true"></div>
+                  <div class="civic-preview-header">
+                    <span class="mono-tag">SYSTEM MODULES</span>
+                    <div class="preview-tab-buttons" role="tablist" aria-label="Project module preview tabs">
+                      <button type="button" class="preview-tab active" data-preview="ai" role="tab" aria-selected="true">AI Engine</button>
+                      <button type="button" class="preview-tab" data-preview="map" role="tab" aria-selected="false">Geo Map</button>
+                      <button type="button" class="preview-tab" data-preview="admin" role="tab" aria-selected="false">Admin Panel</button>
+                    </div>
+                  </div>
+
+                  <div class="preview-screen" id="projectPreviewScreen">
+                  <div class="preview-panel active" data-panel="ai">
+                    <div class="sim-row">
+                      <span class="sim-label">Input Complaint</span>
+                      <span class="sim-val">"Water leaking from main pipeline near school"</span>
+                    </div>
+                    <div class="sim-metrics">
+                      <div class="sim-chip cyan">
+                        <small>Classification</small>
+                        <strong>Water Leakage</strong>
+                      </div>
+                      <div class="sim-chip purple">
+                        <small>Priority</small>
+                        <strong>High Priority</strong>
+                      </div>
+                      <div class="sim-chip blue">
+                        <small>Duplicate Check</small>
+                        <strong>Area Proximity Scan</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="preview-panel" data-panel="map">
+                    <div class="map-sim-grid">
+                      <div class="map-pin pin-1"><span>Pothole</span></div>
+                      <div class="map-pin pin-2"><span>Water Leak</span></div>
+                      <div class="map-pin pin-3"><span>Garbage</span></div>
+                      <div class="map-grid-caption">Leaflet / OpenStreetMap Pin Telemetry</div>
+                    </div>
+                  </div>
+
+                  <div class="preview-panel" data-panel="admin">
+                    <div class="admin-sim-bars">
+                      <div class="admin-stat"><span>Role-Based Access</span><strong>Admin &amp; Citizen</strong></div>
+                      <div class="admin-stat"><span>Workflow Status</span><strong>Pending &rarr; In Progress &rarr; Resolved</strong></div>
+                      <div class="admin-stat"><span>Audit &amp; Alerts</span><strong>Status History + Notifications</strong></div>
+                    </div>
+                  </div>
+                </div>
+                </div>
+              </div>
+
+              <div class="tech-stack-list" aria-label="Technologies used">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>SQLite</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Scikit-learn</span>
+                <span>Leaflet/OpenStreetMap</span>
+              </div>
+            </div>
+
+            <!-- Right Side: Complete Verified Details -->
+            <div class="project-info-pane">
+              <h3 class="project-title">Smart Community Solver &ndash; AI-Based Civic Problem Management System</h3>
+              <p class="project-desc">
+                A civic complaint management platform that helps people report local issues such as potholes, garbage, water leakage and drainage problems.
+              </p>
+
+              <div class="project-features-wrap">
+                <h4>Implemented &amp; Verified Features</h4>
+                <ul class="project-features-list">
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>User registration and login</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>Complaint submission and management</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>AI-based complaint classification</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>Priority prediction</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>Duplicate complaint detection</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>Location-based map</span>
+                  </li>
+                  <li>
+                    <span class="feat-check" aria-hidden="true">&#10003;</span>
+                    <span>Admin dashboard</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">06 / CREDENTIALS</span>
+          <h2 class="section-title">Professional <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">Continuous learning across Data Analytics, Cloud, Python, DevOps, and Mobile Development.</p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Forage</span>
+                <span class="cert-date">June 2026</span>
+              </div>
+              <h3>Deloitte Data Analytics Job Simulation</h3>
+              <p class="cert-domain">Data Analytics &amp; Business Insights</p>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Aajhub &amp; Sapienz Recruit</span>
+                <span class="cert-date">August 2025</span>
+              </div>
+              <h3>Complete AWS Course</h3>
+              <p class="cert-domain">Cloud Computing Fundamentals</p>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Aajhub &amp; Sapienz Recruit</span>
+                <span class="cert-date">2025</span>
+              </div>
+              <h3>Python Programming Fundamentals</h3>
+              <p class="cert-domain">Core Python &amp; Problem Solving</p>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Aajhub &amp; Sapienz Recruit</span>
+                <span class="cert-date">2025</span>
+              </div>
+              <h3>Complete DevOps Course</h3>
+              <p class="cert-domain">CI/CD, Automation &amp; Workflows</p>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Certification</span>
+                <span class="cert-date">2025</span>
+              </div>
+              <h3>Flutter Development Course</h3>
+              <p class="cert-domain">Cross-Platform App Development</p>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card cert-card tilt-card reveal-up" data-tilt-max="7">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <div class="cert-top">
+                <span class="cert-issuer">Digisoft</span>
+                <span class="cert-date">August 2025</span>
+              </div>
+              <h3>Career Opportunities in Digital Marketing</h3>
+              <p class="cert-domain">Digital Strategy &amp; Analytics</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">07 / MILESTONES</span>
+          <h2 class="section-title">Key <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">Innovation, collaboration, and leadership beyond the classroom.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="glass-card glow-card achievement-card reveal-up">
+            <div class="glow-border"></div>
+            <div class="card-body achievement-body">
+              <div class="achievement-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                  <path d="M4 22h16" />
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                </svg>
+              </div>
+              <div>
+                <span class="achievement-tag">01 // NATIONAL HACKATHON</span>
+                <h3>Participated in Smart India Hackathon (SIH)</h3>
+                <p>Collaborated under competitive hackathon timelines to conceptualize and engineer practical technology solutions for real-world problem statements.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card glow-card achievement-card reveal-up">
+            <div class="glow-border"></div>
+            <div class="card-body achievement-body">
+              <div class="achievement-icon purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                </svg>
+              </div>
+              <div>
+                <span class="achievement-tag">02 // CAMPUS LEADERSHIP</span>
+                <h3>Received College Ambassador Certificate</h3>
+                <p>Recognized for student outreach, peer coordination, and representing technical initiatives across campus communities.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video 1-Inspired Bold Dot-Matrix Statement Callout -->
+    <div class="statement-banner reveal-up" aria-hidden="true">
+      <div class="container statement-inner">
+        <span class="mono-tag">ENGINEERED WITH PRECISION</span>
+        <div class="dotmatrix-title">CODE THAT SHIPS</div>
+        <div class="statement-accent-bar"><span></span></div>
+      </div>
+    </div>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header contact-hero-header reveal-up">
+          <span class="section-eyebrow">08 / AVAILABLE FOR INTERNSHIPS &amp; SOFTWARE ROLES</span>
+          <h2 class="section-title contact-oversized-title">LET&rsquo;S BUILD <span class="gradient-text">INTELLIGENT SYSTEMS.</span></h2>
+          <p class="section-subtitle">Open to software development, artificial intelligence, and data science opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card glow-card contact-info-card reveal-up">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <h3>Direct Contact Channels</h3>
+              <p class="contact-intro">Reach out directly via phone or email, or connect through any of my official profiles below.</p>
+
+              <div class="contact-links-list">
+                <a href="tel:+919490624728" class="contact-item" aria-label="Call Gaddam Vijay Kumar at +91 9490624728">
+                  <span class="contact-item-icon cyan" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <small>Phone</small>
+                    <strong>+91 9490624728</strong>
+                  </div>
+                </a>
+
+                <a href="mailto:vijayreddy8692@gmail.com" class="contact-item" aria-label="Email Gaddam Vijay Kumar at vijayreddy8692@gmail.com">
+                  <span class="contact-item-icon purple" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                  </span>
+                  <div>
+                    <small>Email</small>
+                    <strong>vijayreddy8692@gmail.com</strong>
+                  </div>
+                </a>
+
+                <div class="contact-item static-item">
+                  <span class="contact-item-icon blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <small>Location</small>
+                    <strong>Udayagiri, Andhra Pradesh, India</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card glow-card contact-social-card reveal-up">
+            <div class="glow-border"></div>
+            <div class="card-body">
+              <h3>Social Profiles &amp; Quick Action</h3>
+              <p class="contact-intro">Follow my coding repositories, professional updates, or send a direct email right away.</p>
+
+              <div class="contact-social-grid">
+                <a href="https://www.linkedin.com/in/gaddam-vijay-kumar-reddy-b51a522a6/" target="_blank" rel="noopener noreferrer" class="social-card-link social-linkedin" aria-label="Open LinkedIn Profile in a new tab">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <div>
+                    <strong>LinkedIn</strong>
+                    <span>Professional Network</span>
+                  </div>
+                </a>
+
+                <a href="https://github.com/Vijay-Kumar143" target="_blank" rel="noopener noreferrer" class="social-card-link social-github" aria-label="Open GitHub Profile in a new tab">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  <div>
+                    <strong>GitHub</strong>
+                    <span>Code &amp; Repositories</span>
+                  </div>
+                </a>
+
+                <a href="https://www.instagram.com/vijay__reddy____/" target="_blank" rel="noopener noreferrer" class="social-card-link social-instagram" aria-label="Open Instagram Profile in a new tab">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                  </svg>
+                  <div>
+                    <strong>Instagram</strong>
+                    <span>@vijay__reddy____</span>
+                  </div>
+                </a>
+              </div>
+
+              <div class="contact-cta-actions">
+                <a href="mailto:vijayreddy8692@gmail.com?subject=Portfolio%20Inquiry%20-%20Gaddam%20Vijay%20Kumar" class="btn btn-primary magnetic">
+                  <span>Compose Email</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </a>
+                <a href="tel:+919490624728" class="btn btn-glass magnetic">Call Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. ANIMATED FOOTER -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-glow-line" aria-hidden="true"></div>
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-badge">VK</span>
+          <span class="brand-text">Gaddam Vijay Kumar</span>
+        </a>
+        <p class="footer-tagline">Engineering intelligent software with Python, AI, and Data Science.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Quick Links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#internship">Internship</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Project</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <div class="social-icons floating-socials">
+          <a href="https://www.linkedin.com/in/gaddam-vijay-kumar-reddy-b51a522a6/" target="_blank" rel="noopener noreferrer" class="social-icon-link social-linkedin magnetic" aria-label="LinkedIn Profile (opens in new tab)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="https://github.com/Vijay-Kumar143" target="_blank" rel="noopener noreferrer" class="social-icon-link social-github magnetic" aria-label="GitHub Profile (opens in new tab)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/vijay__reddy____/" target="_blank" rel="noopener noreferrer" class="social-icon-link social-instagram magnetic" aria-label="Instagram Profile (opens in new tab)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Gaddam Vijay Kumar. Built in Udayagiri, Andhra Pradesh, India.</p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <span>Top</span>
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Optional CDN Libraries with Graceful Local Fallback -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Modular Portfolio Scripts -->
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/hero3d.js"></script>
+  <script defer src="js/effects.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
